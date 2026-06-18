@@ -48,6 +48,11 @@ input {
   color: #1f2328;
 }
 
+input[type="checkbox"] {
+  min-width: auto;
+  margin: 0;
+}
+
 #providerStatus {
   font-weight: 600;
 }
@@ -55,6 +60,14 @@ input {
 .settings-actions {
   display: flex;
   gap: 8px;
+}
+
+.toggle-row {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  color: #1f2328;
 }
 
 ul {
